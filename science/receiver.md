@@ -11,7 +11,7 @@ The map preserves both norms and their inner product. Orthogonal-mode detection 
 
 ## A discrete two-port implementation
 
-For even $`K`$, use two disjoint copies of the same pulse shape, early $`E_b`$ and late $`L_b`$, in each of $`K`$ equally likely blocks. Let $`\theta_b=2\pi b/K`$ and $`0<\eta<\pi/K`$. Prepare the relative branch waveforms
+For even $`K`$, use two disjoint copies of the same pulse shape, early $`E_b`$ and late $`L_b`$, in each of $`K`$ equally likely blocks. Let $`\theta_b=2\pi b/K`$ and $`0\lt \eta\lt \pi/K`$. Prepare the relative branch waveforms
 
 ```math
 u_b=\frac{E_b+L_b}{\sqrt{2}},\qquad

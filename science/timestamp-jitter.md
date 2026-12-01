@@ -45,7 +45,7 @@ Symmetry makes $`c_0,c_1`$ real. The optimal per-click scores are
 
 | Receiver | Optimal score |
 | --- | --- |
-| Direct timing | $`|c_0+c_1|\cos\eta`$ |
+| Direct timing | $`\lvert c_0+c_1\rvert\cos\eta`$ |
 | Routed timing | $`S\cos\eta`$ |
 | Any block-independent coherent POVM, with perfect overlap | $`B`$ |
 | The fixed two-port analyzer, with calibrated overlap $`\gamma\in[0,1]`$ and its label decoder optimized | $`\max\{\cos\eta,\gamma\}\,B`$ |
