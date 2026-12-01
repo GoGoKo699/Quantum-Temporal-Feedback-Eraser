@@ -344,13 +344,13 @@ The 30 milestones trace how a photon receiver reverses qubit dephasing when it c
 
 **Central question.** What physical mismatch may overwhelm the gain from saving one label?
 
-**Understanding target.** Explain how unequal transmission of the early and late pulses and their imperfect overlap limit coherent recovery. Compare the residual coherence of the coherent and arrival-only receivers under matched loss, including their common fallback.
+**Understanding target.** Separate unequal transmission, imperfect optical overlap and timestamp errors. Explain why equal surviving Fourier weights make the coherent and routed timing scores agree at four blocks under the matched timestamp law. Include their common no-click fallback.
 
 **Dependencies and story role.** M19, M24, M26–M27. Connect small theoretical errors to operating requirements on a specific receiver.
 
-**Conceptual connection.** The two-pulse implementation turns visibility into a quantitative comparison. Visibility lost to which-time information can remove the advantage of coherent readout.
+**Conceptual connection.** The coherent analyzer can use the parity of the reported slot, but equiprobable shift parities need not carry equal phase information. Working with the conditional overlap weights gives the resource comparison.
 
-**Sources.** [Receiver](../science/receiver.md) · [Robustness](../science/robustness.md)
+**Sources.** [Receiver](../science/receiver.md) · [Robustness](../science/robustness.md) · [Matched timestamp jitter](../science/timestamp-jitter.md)
 
 ### M29 Where the partition proof stops applying
 
@@ -368,7 +368,7 @@ The 30 milestones trace how a photon receiver reverses qubit dephasing when it c
 
 **Central question.** Which resources let one recover the qubit and which determine the remaining error?
 
-**Understanding target.** Tell the scientific story from photon-induced dephasing through block coherence, Gram realization, shared phases, exact and approximate bounds, and the timing benchmark. Specify which results use strict winding, uniformity, ideal optical access, or the particular discrete embodiment.
+**Understanding target.** Tell the scientific story from photon-induced dephasing through block coherence, Gram realization, shared phases, exact and approximate bounds, and the timing benchmark. Specify which results use strict winding, uniformity, ideal optical access, or the particular discrete embodiment. State which clock records and detector channels are shared when comparing the jittered receivers.
 
 **Dependencies and story role.** M11, M18–M21, M24, M26–M29. Combine the theorem, constructive receiver, and scope in one operational account.
 

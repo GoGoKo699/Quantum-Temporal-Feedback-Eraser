@@ -9,6 +9,7 @@ The conditional photon waveforms store an unknown qubit's phase in system–fiel
 | What is the optimal error below that threshold? | [Approximate recovery](approximate.md) |
 | What optics implements the measurement? | [Receiver](receiver.md) |
 | What happens with asymmetric loss, jitter and phase noise? | [Robustness](robustness.md) |
+| Which timestamp errors erase the coherent gain? | [Matched detector timestamp jitter](timestamp-jitter.md) |
 | What changes when temporal windows overlap? | [Overlapping windows](overlapping.md) |
 
 The group of phase labels must work across all accessible windows. In the segmented model this is a common convex polygon problem. The polygon viewpoint yields a constructive optimum and identifies the overlap assumption needed for the exact counting law.

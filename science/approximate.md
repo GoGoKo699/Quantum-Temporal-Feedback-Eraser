@@ -35,7 +35,7 @@ For $`K\ge4`$ equally sized blocks of the uniform packet, write $`r=\mathrm{sinc
 
 If the nearest phase label is angular distance $`d_b`$ from block center $`\theta_b`$, the same dual bound with normal $`e^{i\theta_b}`$ gives block error at least $`\sin^2((d_b-\alpha)_+/2)`$. Each label lies at distance strictly less than $`\pi/K`$ from at most one center. At least $`K-M`$ centers therefore have error at least $`1/(9K^2)`$.
 
-For $`K/2\le M<K`$, merge $`K-M`$ disjoint neighboring pairs of centers into their midpoints. Keep all other centers as labels. The largest label gap is at most $`4\pi/K\le\pi`$, so the hull contains the origin. Every unmerged block is corrected exactly. Each paired block may ignore its local measurement and use its nearest midpoint at error $`[1-r\cos(\pi/K)]/2\le\pi^2/(3K^2)`$. Combining the bounds gives
+For $`K/2\le M\lt K`$, merge $`K-M`$ disjoint neighboring pairs of centers into their midpoints. Keep all other centers as labels. The largest label gap is at most $`4\pi/K\le\pi`$, so the hull contains the origin. Every unmerged block is corrected exactly. Each paired block may ignore its local measurement and use its nearest midpoint at error $`[1-r\cos(\pi/K)]/2\le\pi^2/(3K^2)`$. Combining the bounds gives
 
 ```math
 \frac{K-M}{9K^3}\ \le\ \varepsilon_{\mathrm{seg}}(K,M)\
