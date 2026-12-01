@@ -38,7 +38,7 @@ This example uses two labels **within** a window. Fewer than four labels **acros
 
 ## Add a noisy timestamp to the two-bin receiver
 
-In the discrete receiver, there are eight nominal slots for four blocks. On a click, keep the measurement outcome and add a classical offset to the timestamp. Suppose the offset is zero with probability $`1-p`$ or one slot in either direction with probability $`p/2`$ each. A conditional effect for each new record is the sum of the contributing original effects weighted by their offset probabilities. This is classical postprocessing of the measurement in Watrous `2.3.1.
+In the discrete receiver, there are eight nominal slots for four blocks. On a click, keep the measurement outcome and add a classical offset to the timestamp. Suppose the offset is zero with probability $`1-p`$ or one slot in either direction with probability $`p/2`$ each. A conditional effect for each new record is the sum of the contributing original effects weighted by their offset probabilities. This is classical postprocessing of the measurement in Watrous §2.3.1.
 
 When the optics align clicks in late slots, the reported parity reveals the parity of the offset. The surviving complex weights are $`1-p`$ and $`p\cos(\pi/4)`$. Each combines different possible true block phases. Set $`p=2-\sqrt2`$ to make them equal. The conditional channel still has phase noise, but the optimized phase coherence now agrees for a routed timing detector and the best coherent detector in the model. To convert the common score $`C`$ to the full channel error, include transmission $`q`$ and use $`(1-qC)/2`$. [Matched detector timestamp jitter](../science/timestamp-jitter.md)
 
