@@ -9,6 +9,7 @@
 - [Approximate recovery](science/approximate.md): optimal fixed-alphabet score, matched arrival-time error, and near-threshold bounds.
 - [Receiver](science/receiver.md): Gram-matching mode receiver and reusable optical two-bin implementation.
 - [Robustness](science/robustness.md): matched discrete timing comparison, attenuation, modal overlap and jitter.
+- [Matched detector timestamp jitter](science/timestamp-jitter.md) — optimal noisy timing and ideal coherent scores, the equal-weight tie, and the imperfect two-port comparison.
 - [Overlapping windows](science/overlapping.md): local-effect converse and quantile-pairing receiver.
 - [Related work](references/RELATED_WORK.md): attribution for environment-assisted correction and optical detection.
 - [Learning route](learning/README.md): 30 milestones and one textbook bridge.

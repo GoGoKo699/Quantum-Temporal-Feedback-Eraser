@@ -10,6 +10,8 @@
 
 The unknown input may be entangled with a reference. The optical helper receives one photon in a single rail, has calibrated local phase control, and sends one message at a fixed time. The ideal guarantees account for every trial. The [optical analysis](science/robustness.md) gives the loss, arm balance, timing and phase conditions for a discrete implementation.
 
+Under the same detector timestamp jitter, the coherent receiver's gain depends on the surviving even and odd timing weights. When these weights agree, a routed timing detector matches every block-independent coherent measurement, even with perfect optical overlap. The [matched jitter analysis](science/timestamp-jitter.md) gives the exact scores and the comparison with a noisy two-port analyzer.
+
 ## Read the project
 
 - [Scientific account](science/README.md) leads from the isometry through the recovery theorem, optimal error, receiver and overlap construction.

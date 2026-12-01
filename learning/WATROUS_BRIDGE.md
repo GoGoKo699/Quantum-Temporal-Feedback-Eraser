@@ -10,7 +10,7 @@ The educational anchor is **John Watrous, *The Theory of Quantum Information*, C
 |---|---|---|
 | Qubit, photon, and reference (M01–M04) | [§§2.1.2–2.1.3](https://cs.uwaterloo.ca/~watrous/TQI/TQI.2.pdf) | Pure states, joint registers, and partial trace. |
 | Emission and correction (M03–M10, M14–M16) | [§§2.2.1–2.2.3](https://cs.uwaterloo.ca/~watrous/TQI/TQI.2.pdf) | Completely positive maps, isometries, and Kraus representations. |
-| Receiver effects and their realization (M05–M08, M13, M18–M19) | [§§2.3.1–2.3.2](https://cs.uwaterloo.ca/~watrous/TQI/TQI.2.pdf) | Measurement effects, classical outcomes, and Naimark dilation (Theorem 2.42). |
+| Receiver effects, readout and realization (M05–M08, M13, M18–M19, M28) | [§§2.3.1–2.3.2](https://cs.uwaterloo.ca/~watrous/TQI/TQI.2.pdf) | Measurement effects, classical outcomes, and Naimark dilation (Theorem 2.42). |
 | Bell-state and worst-case channel error (M10, M14–M15, M27) | [§§3.2.1, 3.3.1–3.3.3](https://cs.uwaterloo.ca/~watrous/TQI/TQI.3.pdf) | Pure-target fidelity, the role of a reference, and the completely bounded trace norm. |
 | Entropy of the phase label (M21) | [§§5.1.1–5.1.2](https://cs.uwaterloo.ca/~watrous/TQI/TQI.5.pdf) | Shannon entropy, conditional entropy, and nonnegative relative entropy. |
 
@@ -35,6 +35,12 @@ Within the window with overlap $`z_b=r w_b`$, use labels with phases $`w_b`$ and
 In either port the qubit amplitudes pick up equal moduli, and the amplitude on $`\lvert1\rangle`$ acquires the port's label phase. The holder applies its inverse. Every port and window then gives back the input qubit, including its correlations with $`R`$. The helper can use the window locally to name the port's phase and deliver that label at the common time. The receiver has two local outputs for this construction and four different messages across the packet. [Model](../science/model.md) · [Receiver](../science/receiver.md)
 
 This example uses two labels **within** a window. Fewer than four labels **across** the packet cannot reach exact recovery because each open quarter-turn arc must contain a distinct label phase. Ideal arrival-time detection followed by optimal four-label encoding has error $`(1-r)/2>0`$. The latter detector resolves arrival time fully and still lacks interference between times within a window. [Exact lower bound](../science/exact.md) · [Arrival-time comparison](../science/approximate.md)
+
+## Add a noisy timestamp to the two-bin receiver
+
+In the discrete receiver, there are eight nominal slots for four blocks. On a click, keep the measurement outcome and add a classical offset to the timestamp. Suppose the offset is zero with probability $`1-p`$ or one slot in either direction with probability $`p/2`$ each. A conditional effect for each new record is the sum of the contributing original effects weighted by their offset probabilities. This is classical postprocessing of the measurement in Watrous `2.3.1.
+
+When the optics align clicks in late slots, the reported parity reveals the parity of the offset. The surviving complex weights are $`1-p`$ and $`p\cos(\pi/4)`$. Each combines different possible true block phases. Set $`p=2-\sqrt2`$ to make them equal. The conditional channel still has phase noise, but the optimized phase coherence now agrees for a routed timing detector and the best coherent detector in the model. To convert the common score $`C`$ to the full channel error, include transmission $`q`$ and use $`(1-qC)/2`$. [Matched detector timestamp jitter](../science/timestamp-jitter.md)
 
 ## Where the project begins
 
